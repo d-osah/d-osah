@@ -6,7 +6,7 @@ This repository contains frameworks, case studies, and analytics concepts focuse
 Focus Areas:
 - CX Process Improvement
 - Contact Center Operations
-- Back-ofice operations
+- Back-office operations
 - Omnichannel Support Systems
 - CX Analytics
 - CRM Optimization (Zendesk, Intercom, Zoho)
