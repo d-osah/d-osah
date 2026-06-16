@@ -10,6 +10,7 @@ Focus Areas:
 - Omnichannel Support Systems
 - CX Analytics
 - CRM Optimization (Zendesk, Intercom, Zoho)
+- Training - Learning & Development
 
 Purpose:
 To document operational models and technology frameworks that improve customer retention, service efficiency, and revenue outcomes.
